@@ -103,12 +103,19 @@ nav a { font-size: 15px; font-weight: 600; text-decoration: none; }
   gap: clamp(30px, 5.3vw, 80px);
   padding-block: clamp(44px, 6.25vw, 92px);
 }
-.eyebrow, .label, .event dt, .city figcaption {
+.label, .event dt, .city figcaption {
   font: 500 12px/1.4 var(--mono);
   text-transform: uppercase;
   letter-spacing: 0.085em;
 }
-.eyebrow { display: flex; align-items: center; gap: 9px; color: var(--accent); }
+.conference-line {
+  border-left: 3px solid var(--accent);
+  padding-left: 12px;
+  color: var(--ink);
+  font-size: clamp(18px, 1.6vw, 23px);
+  line-height: 1.2;
+}
+.conference-line strong { font-weight: 700; }
 .signal {
   display: inline-block;
   flex: none;
