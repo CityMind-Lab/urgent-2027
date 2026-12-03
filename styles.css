@@ -353,6 +353,15 @@ h2 {
   .organizer-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .organizer-heading .text-link { margin-top: 0; }
 }
+@media (min-width: 741px) {
+  .hero { align-items: stretch; }
+  .hero-copy { display: flex; flex-direction: column; justify-content: space-between; }
+  .hero-description { max-width: none; font-size: clamp(16px, 1.3vw, 19px); }
+  .city { display: flex; position: relative; }
+  .city-image { flex: 1; }
+  .city-image img { height: 100%; }
+  .city figcaption { position: absolute; top: 100%; }
+}
 @media (max-width: 740px) {
   .masthead { min-height: 0; align-items: flex-start; flex-direction: column; gap: 12px; padding-block: 14px; }
   nav { column-gap: 20px; row-gap: 8px; }
