@@ -317,6 +317,10 @@ h2 {
 .organizer-list h4 a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .organizer-list p { margin-top: 4px; font-size: 14px; }
 
+#program-committee { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--rule); }
+#program-committee h3 { font: 400 26px/1.1 var(--serif); }
+#program-committee p { margin-top: 8px; color: var(--muted); }
+
 .page-footer { border-top: 1px solid var(--rule); }
 .footer-inner {
   display: flex;
